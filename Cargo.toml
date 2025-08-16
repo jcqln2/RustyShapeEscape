@@ -1,0 +1,3 @@
+[dependencies]
+bevy = "0.14"
+rand = "0.8"
